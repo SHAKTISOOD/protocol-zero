@@ -1,0 +1,12 @@
+{
+  "name": "PROTOCOL ZERO",
+  "short_name": "PROTOCOL ZERO",
+  "description": "First-person cyberpunk parkour and combat.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#06070d",
+  "theme_color": "#06070d",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

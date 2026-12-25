@@ -1,0 +1,7 @@
+{
+  "appId": "com.protocolzero.game",
+  "appName": "PROTOCOL ZERO",
+  "webDir": "dist",
+  "backgroundColor": "#06070d",
+  "loggingBehavior": "none"
+}
